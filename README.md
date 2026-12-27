@@ -154,7 +154,7 @@ The goal is not just to generate answers, but to make financial insights **trace
 
 ```bash
 git clone -b anushka-345-financial-intelligence-graphrag https://github.com/Anushka-345/graph-financial-intelligence.git
-cd GraphRAG
+cd graph-financial-intelligence
 ```
 
 ### 2. Configure Environment Variables
